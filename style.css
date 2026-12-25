@@ -215,3 +215,12 @@ h1 br{display:none}@media(max-width:760px){h1 br{display:inline}}
 
 /* a phone on its side: this story is a tall picture */
 #turn{display:none}@media (orientation:landscape) and (max-height:480px) and (pointer:coarse){#turn{display:flex;position:fixed;inset:0;z-index:50;background:#170f0c;color:#fdf4db;flex-direction:column;align-items:center;justify-content:center;gap:18px;text-align:center;padding:20px}#turn p{font:400 1.75rem/1.2 var(--d);margin:0;max-width:16em}#turn button{min-height:48px;padding:0 6px;border:0;background:none;color:inherit;font:inherit;font-size:1.0625rem;cursor:pointer;border-bottom:2px dashed #b3261e}}
+
+/* ===== phones: a quiet header and smaller words, so the picture has the room. The areas to tap stay 44px ===== */
+@media(max-width:760px){
+ #bar{padding:4px 8px 4px var(--pad);gap:0}.brand svg{height:29px}:is(.mark,#menubtn,#bagbtn){min-height:44px}#bar :is(.mark,#menubtn,#bagbtn) svg{scale:.8}#bagbtn{font-size:.875rem}
+ .live h1{top:62px;font-size:min(12vw,8.6vh)}.live .lead{font-size:1rem}.live .lead .btn{min-height:46px;font-size:1rem}
+ .live .say.l,.live .say.r{top:64px}.say h2{font-size:clamp(1.75rem,8.6vw,2.5rem)}.say p{font-size:1rem}.say .m{font-size:1.0625rem}
+ .live .top{top:62px}.live .paper h2{font-size:clamp(1.625rem,7.4vw,2.25rem)}.card h3{font-size:1.625rem}.live .top0{top:56px}.top0 b{font-size:1.5rem}.top0 span{font-size:.9375rem}
+ .brand{padding-block:8px}.live #shelf .step button{width:44px}
+}
