@@ -175,3 +175,22 @@ h1 br{display:none}@media(max-width:760px){h1 br{display:inline}}
 .x:focus-visible{outline-offset:-5px}dialog{scrollbar-width:thin;scrollbar-color:rgba(31,26,23,.3) transparent}
 /* before the first pictures arrive: dark words on plain sky, no shade around nothing */
 .lead,.lead::before{transition:color .5s,opacity .5s}.live:not(.ready) .lead{color:var(--ink)}.live:not(.ready) .lead::before{opacity:0}
+
+/* ===== phones: every scene is staged upright. Words stand on top, the thing they speak of fills the space under them ===== */
+@media(max-width:760px){
+ .line{display:none}.brand{padding-bottom:0}#bar{padding:10px 12px 10px var(--pad)}.mark,#menubtn,#bagbtn{min-width:44px;min-height:48px;justify-content:center}
+ .live h1{top:78px;font-size:min(14.6vw,10.5vh);line-height:.96;letter-spacing:-.035em}.live h1 span{display:inline}h1 br{display:none}.live h1{text-wrap:balance}
+ .live .lead{bottom:max(20px,env(safe-area-inset-bottom))}.live .lead .btn{flex:1;white-space:nowrap;padding:0 18px}
+ .live .say.l,.live .say.r{top:84px;--cy:0%}.say h2{font-size:clamp(2.25rem,11vw,3.25rem)}.say p{font-size:1.125rem}.say .m{font-size:1.25rem;margin-bottom:.15em}
+ .live .pale::before{inset:-90px calc(-1*var(--pad)) -120px;background:linear-gradient(rgba(20,12,8,.86),rgba(20,12,8,.74) 60%,transparent)}
+ .live .paper{bottom:max(28px,env(safe-area-inset-bottom))}
+ .live .top{top:80px}.live .top p{max-width:none}
+ .live #shelf{touch-action:pan-y}#shelf button{touch-action:pan-y;-webkit-tap-highlight-color:transparent}.tag{font-size:.9375rem;padding:2px 9px 0}
+ .live .panel{bottom:max(14px,env(safe-area-inset-bottom))}
+ .live .card{left:0;right:0;bottom:78px}.live .card img{height:clamp(150px,27vh,260px);-webkit-mask-image:linear-gradient(transparent,#000 34%,#000 74%,transparent);mask-image:linear-gradient(transparent,#000 34%,#000 74%,transparent)}.live .card>div{padding:0 var(--pad);margin-top:-22px;position:relative}
+ .live .card::before{inset:clamp(70px,13vh,120px) 0 -120px;background:linear-gradient(transparent,rgba(9,14,18,.9) 90px,rgba(9,14,18,.96))}
+ .stops button{font-size:min(.875rem,3.5vw)}
+}
+@media(max-width:760px) and (max-height:640px){.live .card .fest{display:none}.live .card img{height:120px}.live .top p{font-size:1rem}.say h2{font-size:2rem}}
+@media(max-width:760px) and (max-height:660px){.panel legend{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}.panel fieldset{margin-top:2px}.live .panel h2{font-size:1.75rem}.live .buy{margin-top:2px}.live .panel{bottom:8px}}
+@media(max-width:760px){.brand{padding-block:5px}.live .panel:has(#part[hidden]) #ptext{display:block}}
