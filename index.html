@@ -49,7 +49,7 @@
     <div class="w say paper" data-a="5.55" data-b="6.75" data-m="still"><h2>Two sticks, one sheet, rice paste.</h2><p>That is the whole kite. The spine is split bamboo. The bow is bent by hand and tied with the same cotton you fly it on. The paper is thin enough to read the sun through.</p></div>
   </section>
   <section class="stage" id="shop" data-go="8.5" aria-label="Shop">
-    <div id="shelf" class="w" data-a="7.75" data-b="9.35" data-m="none"><img class="flat" data-k="shelf" src="img/shelf.webp" alt=""></div>
+    <div id="shelf" class="w" data-a="7.75" data-b="9.35" data-m="none"><p class="top0"><b>The shelf</b><span>Tap a thing for colours and sizes.</span></p><img class="flat" data-k="shelf" src="img/shelf.webp" alt=""></div>
     <div class="w panel" id="panel" data-a="7.75" data-b="9.35" data-m="still">
       <h2 id="pname"></h2><p id="ptext"></p>
       <fieldset id="part"><legend>Design</legend><div></div></fieldset>
@@ -112,6 +112,9 @@
 <button id="still" type="button" aria-pressed="false"><i aria-hidden="true"></i><span>Pause motion</span></button>
 
 <dialog id="menu" aria-label="Menu"><svg class="alp" viewBox="0 0 84 46" aria-hidden="true"><path d="M0 0C7 -12 5.6000000000000005 -30 0 -40C-5.6000000000000005 -30 -7 -12 0 0" transform="translate(42 44) rotate(0)"/><path d="M0 0C6.5 -11.1 5.2 -27.75 0 -37C-5.2 -27.75 -6.5 -11.1 0 0" transform="translate(42 44) rotate(27)"/><path d="M0 0C6.5 -11.1 5.2 -27.75 0 -37C-5.2 -27.75 -6.5 -11.1 0 0" transform="translate(42 44) rotate(-27)"/><path d="M0 0C5.5 -9.9 4.4 -24.75 0 -33C-4.4 -24.75 -5.5 -9.9 0 0" transform="translate(42 44) rotate(54)"/><path d="M0 0C5.5 -9.9 4.4 -24.75 0 -33C-4.4 -24.75 -5.5 -9.9 0 0" transform="translate(42 44) rotate(-54)"/><path d="M0 0C4 -8.1 3.2 -20.25 0 -27C-3.2 -20.25 -4 -8.1 0 0" transform="translate(42 44) rotate(80)"/><path d="M0 0C4 -8.1 3.2 -20.25 0 -27C-3.2 -20.25 -4 -8.1 0 0" transform="translate(42 44) rotate(-80)"/></svg><nav aria-label="Sections"><a href="#top">The roof<span lang="bn">ছাদ</span></a><a href="#kite">The kite<span lang="bn">ঘুড়ি</span></a><a href="#shop">Shop<span lang="bn">দোকান</span></a><a href="#van">The van<span lang="bn">ভ্যান</span></a><a href="#map">Find us<span lang="bn">ঠিকানা</span></a><a href="#book">Book a roof<span lang="bn">সাকরাইন</span></a></nav><p class="acts"><button class="txt" id="still2" type="button"><span>Pause motion</span></button><button class="txt snd" type="button" aria-pressed="false"><span>Sound on</span></button><button class="txt" id="shut" type="button">Close</button></p></dialog>
+
+<div id="turn"><p>The sky is tall. Turn your phone upright.</p><button type="button" onclick="document.getElementById('turn').remove()">Stay sideways</button></div>
+<dialog id="pick" aria-labelledby="pname"><div class="grip"><i></i><button type="button" class="x" id="pickx" aria-label="Close"></button></div><div class="see"></div><div class="in"></div></dialog>
 
 <dialog id="bag" aria-labelledby="bagh"><div class="sheet">
   <header><h2 id="bagh">Your bag</h2><span id="bagn"></span><button type="button" class="x" id="bagx" aria-label="Close the bag"></button></header>

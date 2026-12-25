@@ -185,7 +185,7 @@ h1 br{display:none}@media(max-width:760px){h1 br{display:inline}}
  .live .pale::before{inset:-90px calc(-1*var(--pad)) -120px;background:linear-gradient(rgba(20,12,8,.86),rgba(20,12,8,.74) 60%,transparent)}
  .live .paper{bottom:max(28px,env(safe-area-inset-bottom))}
  .live .top{top:80px}.live .top p{max-width:none}
- .live #shelf{touch-action:pan-y}#shelf button{touch-action:pan-y;-webkit-tap-highlight-color:transparent}.tag{font-size:.9375rem;padding:2px 9px 0}
+ .live #shelf{touch-action:pan-y}#shelf>button{touch-action:pan-y;-webkit-tap-highlight-color:transparent}.tag{font-size:.9375rem;padding:2px 9px 0}
  .live .panel{bottom:max(14px,env(safe-area-inset-bottom))}
  .live .card{left:0;right:0;bottom:78px}.live .card img{height:clamp(150px,27vh,260px);-webkit-mask-image:linear-gradient(transparent,#000 34%,#000 74%,transparent);mask-image:linear-gradient(transparent,#000 34%,#000 74%,transparent)}.live .card>div{padding:0 var(--pad);margin-top:-22px;position:relative}
  .live .card::before{inset:clamp(70px,13vh,120px) 0 -120px;background:linear-gradient(transparent,rgba(9,14,18,.9) 90px,rgba(9,14,18,.96))}
@@ -194,3 +194,24 @@ h1 br{display:none}@media(max-width:760px){h1 br{display:inline}}
 @media(max-width:760px) and (max-height:640px){.live .card .fest{display:none}.live .card img{height:120px}.live .top p{font-size:1rem}.say h2{font-size:2rem}}
 @media(max-width:760px) and (max-height:660px){.panel legend{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}.panel fieldset{margin-top:2px}.live .panel h2{font-size:1.75rem}.live .buy{margin-top:2px}.live .panel{bottom:8px}}
 @media(max-width:760px){.brand{padding-block:5px}.live .panel:has(#part[hidden]) #ptext{display:block}}
+
+/* ===== the shop on a phone: a cabinet two across that scrolls with the page, and a sheet from the bottom ===== */
+.top0,.rail{display:none}#pick:not([open]){display:none}
+@media(max-width:760px){
+ .live #shelf>button .tag{display:none}.live .top0{display:block;position:absolute;left:var(--pad);right:var(--pad);top:70px;margin:0;color:var(--rice);line-height:1.25}.top0 b{display:block;font:400 1.75rem/1.1 var(--d)}.top0 span{font-size:1rem;color:#dccdb8}
+ .live .rail{position:absolute;display:grid;grid-template-columns:1fr auto;grid-template-rows:auto 1fr;align-items:center;align-content:center;padding:6px 4px 8px 12px;margin:0;box-sizing:border-box;background:var(--rice);color:var(--ink);box-shadow:inset 0 0 0 1px rgba(60,30,14,.18)}
+ .rail b{grid-column:1/3;font:400 1.1875rem/1.2 var(--d)}.rail strong{font-weight:500;font-size:1.0625rem}
+ .rail .step{display:flex;align-items:center;border:0;padding:0;margin:0}#shelf .step button{position:static;width:40px;height:44px;border:0;border-radius:50%;background:none;color:var(--ink);font:500 1.5rem/1 var(--f);display:grid;place-items:center;padding:0;-webkit-tap-highlight-color:transparent}
+ #shelf .more{background:radial-gradient(circle,var(--red) 0 17px,transparent 17.6px)!important;color:#fff!important}.rail .more:active{transform:scale(.92)}.rail output{min-width:18px;text-align:center;font-weight:500;font-size:1.0625rem}.rail:not(.has) :is(.less,output){visibility:hidden}
+ #pick{margin:auto 0 0;width:100%;max-width:none;height:auto;max-height:92svh;overflow-y:auto;background:var(--wood);color:var(--rice);border-radius:18px 18px 0 0;overscroll-behavior:contain}#pick[open]{animation:rise .32s cubic-bezier(.2,.8,.2,1)}@keyframes rise{from{transform:translateY(100%)}}
+ #pick .grip{position:sticky;top:0;z-index:2;height:0}#pick .grip::before{content:"";position:absolute;inset:0 0 auto;height:44px}#pick .grip i{position:absolute;left:50%;top:9px;width:44px;height:4px;margin-left:-22px;border-radius:4px;background:rgba(253,244,226,.7)}#pick .x{position:absolute;right:8px;top:8px;color:var(--rice)}
+ #pick .see{height:min(33svh,250px);overflow:hidden;display:grid;place-items:center;background:#3a1c10;-webkit-mask-image:linear-gradient(#000 80%,transparent);mask-image:linear-gradient(#000 80%,transparent)}#pick .see>*{position:static;height:min(33svh,250px)!important;width:auto!important;max-width:none;display:block;-webkit-mask-image:linear-gradient(90deg,transparent,#000 16%,#000 84%,transparent);mask-image:linear-gradient(90deg,transparent,#000 16%,#000 84%,transparent)}
+ #pick .panel{position:static;width:auto;padding:0 var(--pad) max(18px,env(safe-area-inset-bottom));margin-top:-14px;opacity:1;transform:none;background:none}#pick .panel h2{font-size:2rem;margin:0}#pick #ptext{display:block;font-size:1.0625rem;color:#e6d9c6;margin:.15em 0 0}
+ #pick .panel fieldset{margin-top:14px}#pick .panel legend{position:static;clip-path:none;width:auto;height:auto;font-size:1rem;margin-bottom:4px}#pick #part label{width:62px}#pick .art{width:58px;height:54px}#pick .art canvas{width:54px;height:54px}#pick #part em{font-size:.8125rem;letter-spacing:-.02em;white-space:normal;line-height:1.15}#pick .dot{width:46px;height:46px}#pick .pill{min-height:46px;font-size:1.0625rem}
+ #pick .two{flex-wrap:wrap}#pick .buy{margin-top:16px}#pick .buy .btn{min-height:54px;flex:1;max-width:220px}#pick .hint{display:none}
+ .stops button{font-size:0!important}
+ #bar.inshop{background:#160d0a}#bar.inshop::before{opacity:0}
+}
+
+/* a phone on its side: this story is a tall picture */
+#turn{display:none}@media (orientation:landscape) and (max-height:480px) and (pointer:coarse){#turn{display:flex;position:fixed;inset:0;z-index:50;background:#170f0c;color:#fdf4db;flex-direction:column;align-items:center;justify-content:center;gap:18px;text-align:center;padding:20px}#turn p{font:400 1.75rem/1.2 var(--d);margin:0;max-width:16em}#turn button{min-height:48px;padding:0 6px;border:0;background:none;color:inherit;font:inherit;font-size:1.0625rem;cursor:pointer;border-bottom:2px dashed #b3261e}}
